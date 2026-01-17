@@ -1,0 +1,1 @@
+These are the examples that help in how the solid principles are working.
